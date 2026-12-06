@@ -13,9 +13,13 @@
 
 ## About
 
-I am an ICT Engineering student focused on networks, Linux, cloud fundamentals, IoT systems and practical security testing. I like projects where software has to meet real systems: embedded hardware, network labs, databases, deployment pipelines and user-facing interfaces.
+I am an ICT Engineering student at Metropolia University of Applied Sciences, specializing in Smart IoT Systems, with a strong interest in networking, Linux, cloud technologies, cybersecurity and software development.
 
-This GitHub profile collects selected course and personal projects that show how I build, test, document and improve real technical work.
+I gained professional industry experience at Kuori in summer 2026, working with software development, testing, technical documentation and Linux and Android-based systems.
+
+I enjoy solving complex technical problems and building practical, reliable solutions that bring together software, hardware and infrastructure.
+
+This GitHub profile showcases selected projects that reflect my technical skills, practical experience and continuous professional development.
 
 ## Focus Areas
 
@@ -23,17 +27,19 @@ This GitHub profile collects selected course and personal projects that show how
 - Linux, servers, troubleshooting and practical system work
 - Embedded systems with Raspberry Pi Pico / Pico W
 - IoT device control, sensors and hardware integration
-- Web applications with Python, Flask, MySQL, React and Next.js
+- Web and mobile applications with Python, Flask, React, Next.js, React Native and Expo
+- Backend development with Fastify, MySQL and PostgreSQL
 - Security awareness, phishing simulation and identity-risk thinking
 
 ## Tech I Use
 
-`Linux` `Networking` `Python` `MicroPython` `C` `Raspberry Pi Pico` `IoT` `Flask` `MySQL` `JavaScript` `TypeScript` `React` `Next.js` `Tailwind CSS` `Git` `GitHub Actions`
+`Linux` `Networking` `Python` `MicroPython` `C` `Raspberry Pi Pico` `IoT` `Flask` `MySQL` `JavaScript` `TypeScript` `React` `Next.js` `React Native` `Expo` `Fastify` `PostgreSQL` `Tailwind CSS` `Git` `GitHub Actions`
 
 ## Selected Projects
 
 | Project | Description |
 |---|---|
+| [KeepItGreen](https://github.com/roopeaal/KierratysAppi) | Full-stack, offline-first recycling assistant with on-device AI, visual recognition, barcode scanning and source-backed recycling guidance for iOS, Android and web. |
 | [Interactive Network Topology Portfolio](https://github.com/roopeaal/portfolio) | Next.js portfolio with a Packet Tracer-inspired topology UI, URL-synced project popups and GitHub Pages deployment. |
 | [Christopher Columbus Country Guessing Game](https://github.com/roopeaal/Maanarvauspeli) | Flask and MySQL browser game with Leaflet map interaction, distance/direction hints, scoring and leaderboard. |
 | [PulseMaster HRV Monitor](https://github.com/roopeaal/pulsemaster-hrv-monitor) | Raspberry Pi Pico W MicroPython prototype for heart-rate measurement, PPI collection and HRV metrics on an OLED interface. |
