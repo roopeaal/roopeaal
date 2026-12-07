@@ -1,8 +1,8 @@
 <h1 align="center">Roope Aaltonen</h1>
 
 <p align="center">
-  ICT Engineering student at Metropolia University of Applied Sciences<br />
-  Networking, Linux, cloud, IoT and practical cybersecurity
+  Final-year ICT Engineering student at Metropolia University of Applied Sciences<br />
+  Networking, Linux, cloud, IoT, cybersecurity and software development
 </p>
 
 <p align="center">
@@ -13,13 +13,26 @@
 
 ## About
 
-I am an ICT Engineering student at Metropolia University of Applied Sciences, specializing in Smart IoT Systems, with a strong interest in networking, Linux, cloud technologies, cybersecurity and software development.
+I am a final-year ICT Engineering student at Metropolia University of Applied Sciences, specializing in Smart IoT Systems (IoT and Networks). My main interests are networking, Linux, cloud technologies, IT infrastructure, cybersecurity and software development.
 
-I gained professional industry experience at Kuori in summer 2026, working with software development, testing, technical documentation and Linux and Android-based systems.
+My background combines software development experience at Kuori with an earlier internship in Metropolia's IT Services. Alongside my studies, I build practical projects involving network infrastructure, embedded systems, mobile applications and full-stack development.
 
-I enjoy solving complex technical problems and building practical, reliable solutions that bring together software, hardware and infrastructure.
+I enjoy solving technical problems, building reliable systems and turning ideas into working, well-tested and documented solutions.
 
-This GitHub profile showcases selected projects that reflect my technical skills, practical experience and continuous professional development.
+## Professional Experience
+
+### Kuori — Software team internship
+*June 2026 – September 2026*
+
+- Worked with software development, software testing and technical documentation.
+- Gained hands-on experience with Linux and Android-based systems in a professional technology environment.
+- Contributed to practical technical problem-solving and device-related tasks.
+
+### Metropolia University of Applied Sciences — IT Services internship
+*May 2024 – August 2024*
+
+- Assisted IT Services staff with day-to-day tasks in a user support environment.
+- Gained experience in a professional service environment and supporting departmental activities.
 
 ## Focus Areas
 
@@ -39,7 +52,7 @@ This GitHub profile showcases selected projects that reflect my technical skills
 
 | Project | Description |
 |---|---|
-| [KeepItGreen](https://github.com/roopeaal/KierratysAppi) | Full-stack, offline-first recycling assistant with on-device AI, visual recognition, barcode scanning and source-backed recycling guidance for iOS, Android and web. |
+| [KeepItGreen](https://github.com/roopeaal/KierratysAppi) | Full-stack, offline-first recycling assistant for iOS, Android and web, featuring native on-device AI recognition, barcode scanning and source-backed recycling guidance. |
 | [Interactive Network Topology Portfolio](https://github.com/roopeaal/portfolio) | Next.js portfolio with a Packet Tracer-inspired topology UI, URL-synced project popups and GitHub Pages deployment. |
 | [Christopher Columbus Country Guessing Game](https://github.com/roopeaal/Maanarvauspeli) | Flask and MySQL browser game with Leaflet map interaction, distance/direction hints, scoring and leaderboard. |
 | [PulseMaster HRV Monitor](https://github.com/roopeaal/pulsemaster-hrv-monitor) | Raspberry Pi Pico W MicroPython prototype for heart-rate measurement, PPI collection and HRV metrics on an OLED interface. |
@@ -55,8 +68,8 @@ This GitHub profile showcases selected projects that reflect my technical skills
 
 ## What This Profile Shows
 
-- Hands-on learning through real implementation, testing and documentation.
-- Interest in ICT roles where networking, Linux, cloud, IoT and cybersecurity meet.
+- Professional experience in software development and testing, complemented by hands-on project work.
+- A practical focus on networking, Linux, cloud, IoT, IT infrastructure and cybersecurity.
 - Ability to turn course work into presentable portfolio projects with clear READMEs and deployment details.
 
 ## GitHub Activity
