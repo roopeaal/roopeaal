@@ -15,7 +15,7 @@
 
 I am a final-year ICT Engineering student at Metropolia University of Applied Sciences, specializing in Smart IoT Systems (IoT and Networks). My main interests are networking, Linux, cloud technologies, IT infrastructure, cybersecurity and software development.
 
-My background combines software development experience at Kuori with an earlier internship in Metropolia's IT Services. Alongside my studies, I build practical projects involving network infrastructure, embedded systems, mobile applications and full-stack development.
+I gained industry experience at Kuori through software development, testing and technical documentation. Alongside my studies, I build practical projects involving network infrastructure, embedded systems, mobile applications and full-stack development.
 
 I enjoy solving technical problems, building reliable systems and turning ideas into working, well-tested and documented solutions.
 
@@ -27,12 +27,6 @@ I enjoy solving technical problems, building reliable systems and turning ideas 
 - Worked with software development, software testing and technical documentation.
 - Gained hands-on experience with Linux and Android-based systems in a professional technology environment.
 - Contributed to practical technical problem-solving and device-related tasks.
-
-### Metropolia University of Applied Sciences — IT Services internship
-*May 2024 – August 2024*
-
-- Assisted IT Services staff with day-to-day tasks in a user support environment.
-- Gained experience in a professional service environment and supporting departmental activities.
 
 ## Focus Areas
 
