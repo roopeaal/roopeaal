@@ -28,12 +28,9 @@ I enjoy solving technical problems, building reliable systems and turning ideas 
 - Gained hands-on experience with Linux and Android-based systems in a professional technology environment.
 - Contributed to practical technical problem-solving and device-related tasks.
 
-### Laattapiste Oy — Logistics Worker
-*May 2021 – December 2025*
+**Laattapiste Oy — Logistics Worker** (May 2021 – December 2025)
 
-- Worked with ERP systems in daily inbound and outbound logistics, including order processing, inventory records, picking and shipment verification.
-- Developed practical skills in data accuracy, process management, operational problem-solving and teamwork.
-- This work experience was recognized by Metropolia University of Applied Sciences as Work Placement 1 (15 ECTS credits) toward my ICT Engineering degree.
+Nearly five years of hands-on experience with ERP-driven logistics workflows, including order processing, inventory data and shipment verification. This experience was recognized as Work Placement 1 (15 ECTS credits) toward my ICT Engineering degree.
 
 ## Focus Areas
 
